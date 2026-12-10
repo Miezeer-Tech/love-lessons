@@ -1,0 +1,16 @@
+# LOVE LESSONS — R Ann B & Wack 100
+
+Static site (plain HTML/CSS/JS, no build step). All paths are relative, so it works from a GitHub Pages subpath such as `https://miezeer-tech.github.io/love-lessons/`.
+
+## Preview locally
+    python3 -m http.server 8000   # then open http://localhost:8000/
+
+## Placeholders that need real content (search the code for `TODO`)
+- Host photos: replace `assets/r-ann-b.jpg` and `assets/wack-100.jpg` (4:5 portrait, ~1000x1250). Each is referenced once in `index.html` (`#hosts`). Then delete the `.ph-badge` spans and update the `alt` text.
+- Email signup: `#signup` is not connected to anything (see `js/main.js`). Connect an email service or switch to a mailto: link.
+- Social links and contact email: footer, `index.html`.
+- Watch / Listen sections (`#watch`, `#listen`): "Coming soon" until real links exist.
+- Canonical / Open Graph URLs assume `https://miezeer-tech.github.io/love-lessons/`. Update if the address differs. Preview image: `assets/og-image.png`.
+
+## Credits
+Fonts: Fraunces and Inter Tight (SIL Open Font License), subset and self-hosted in `assets/fonts/`.
