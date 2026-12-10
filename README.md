@@ -12,5 +12,8 @@ Static site (plain HTML/CSS/JS, no build step). All paths are relative, so it wo
 - Watch / Listen sections (`#watch`, `#listen`): "Coming soon" until real links exist.
 - Canonical / Open Graph URLs assume `https://miezeer-tech.github.io/love-lessons/`. Update if the address differs. Preview image: `assets/og-image.png`.
 
+## Logo
+Hand-built vector logo in `assets/logo/` (SVG, text converted to outlines; 2x PNGs included). Cinzel (LOVE, LESSONS, WITH), Pinyon Script (R Ann B), Kaushan Script (Lessons in the square version). Colors: gold #C9A24A to #E3C57A, red #BF1622, white #F6F1E7 on black.
+
 ## Credits
-Fonts: Fraunces and Inter Tight (SIL Open Font License), subset and self-hosted in `assets/fonts/`.
+Fonts: Fraunces, Inter Tight and Cinzel (SIL Open Font License), subset and self-hosted in `assets/fonts/`.
