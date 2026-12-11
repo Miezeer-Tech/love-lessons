@@ -6,7 +6,7 @@ Static site (plain HTML/CSS/JS, no build step). All paths are relative, so it wo
     python3 -m http.server 8000   # then open http://localhost:8000/
 
 ## Placeholders that need real content (search the code for `TODO`)
-- Host photos: replace `assets/r-ann-b.jpg` and `assets/wack-100.jpg` (4:5 portrait, ~1000x1250). Each is referenced once in `index.html` (`#hosts`). Then delete the `.ph-badge` spans and update the `alt` text.
+- Host photos: `assets/wack-100.jpg` is the real photo. R Ann B's is still a placeholder: replace `assets/r-ann-b.jpg` (4:5 portrait, ~1000x1250), referenced once in `index.html` (`#hosts`), then delete her `.ph-badge` span and update the `alt` text.
 - Email signup: `#signup` is not connected to anything (see `js/main.js`). Connect an email service or switch to a mailto: link.
 - Social links and contact email: footer, `index.html`.
 - Watch / Listen sections (`#watch`, `#listen`): "Coming soon" until real links exist.

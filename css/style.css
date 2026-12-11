@@ -168,6 +168,7 @@ em{font-style:italic}
 .host{position:relative}
 .frame{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--red-deep);border-radius:var(--radius);outline:1px solid var(--line);outline-offset:8px}
 .frame img{width:100%;height:100%;object-fit:cover}
+.host-b .frame img.host-photo{object-position:center top}
 .ph-badge{position:absolute;left:.9rem;top:.9rem;background:var(--ink);color:var(--gold);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;padding:.4rem .7rem;border:1px solid var(--gold)}
 .host-no{margin-top:1.5rem;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
 .host-name{font-family:var(--serif);font-weight:500;font-variation-settings:"opsz" 144;font-size:clamp(2.2rem,6vw,4.5rem);line-height:1;letter-spacing:-.02em;margin-top:.3rem}
